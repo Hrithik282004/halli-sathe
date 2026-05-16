@@ -1,0 +1,54 @@
+<resources>
+    <string name="app_name">Halli-Santhe Digital</string>
+    <string name="tagline">Support Local, Buy Local</string>
+    <string name="subtitle">Hyper Local Marketplace</string>
+    <string name="logo_text">HS</string>
+
+    <string name="location_placeholder">Shivamogga, Karnataka</string>
+    <string name="greeting">Hello, Artisan!</string>
+    <string name="search_hint">Search local crafts…</string>
+    <string name="categories_title">Categories</string>
+    <string name="new_arrivals">New Arrivals</string>
+    <string name="no_products">No products found</string>
+
+    <string name="cat_handicrafts">Handicrafts</string>
+    <string name="cat_toys">Toys</string>
+    <string name="cat_home_decor">Home Decor</string>
+    <string name="cat_organic_food">Organic Food</string>
+    <string name="cat_clothes">Clothes</string>
+    <string name="cat_art">Art</string>
+    <string name="cat_all">All</string>
+
+    <string name="view_button">View</string>
+    <string name="rating_prefix"> (4.5)</string>
+    <string name="reviews_suffix"> reviews</string>
+
+    <string name="product_details">Product Details</string>
+    <string name="product_not_found">Product not found</string>
+    <string name="description_label">Description</string>
+    <string name="verified_artisan">Verified Local Artisan</string>
+    <string name="view_shop">View Shop</string>
+    <string name="wishlist">Wishlist</string>
+    <string name="check_stock">Check Stock</string>
+    <string name="request_sent">Request sent to artisan</string>
+
+    <string name="list_product_title">List Your Product</string>
+    <string name="add_photos">Add Product Photos</string>
+    <string name="product_name_label">Product Name</string>
+    <string name="price_label">Price (₹)</string>
+    <string name="category_label">Category</string>
+    <string name="seller_name_label">Seller/Artisan Name</string>
+    <string name="publish_button">Publish Product</string>
+    <string name="fill_fields_error">Please fill all fields</string>
+    <string name="product_added_success">Product added successfully!</string>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_favorites">Favorites</string>
+    <string name="nav_cart">Cart</string>
+    <string name="nav_profile">Profile</string>
+
+    <string name="switch_language">Change Language</string>
+    <string name="lang_en">English</string>
+    <string name="lang_kn">ಕನ್ನಡ</string>
+</resources>

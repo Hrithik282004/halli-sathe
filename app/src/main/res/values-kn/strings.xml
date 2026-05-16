@@ -1,0 +1,54 @@
+<resources>
+    <string name="app_name">ಹಳ್ಳಿ ಸಂತೇ ಡಿಜಿಟಲ್</string>
+    <string name="tagline">ಸ್ಥಳೀಯರನ್ನು ಬೆಂಬಲಿಸಿ, ಸ್ಥಳೀಯವಾಗಿ ಖರೀದಿಸಿ</string>
+    <string name="subtitle">ಹೈಪರ್ ಲೋಕಲ್ ಮಾರ್ಕೆಟ್‌ಪ್ಲೇಸ್</string>
+    <string name="logo_text">ಹಸಂ</string>
+
+    <string name="location_placeholder">ಶಿವಮೊಗ್ಗ, ಕರ್ನಾಟಕ</string>
+    <string name="greeting">ನಮಸ್ಕಾರ, ಕಲಾವಿದರೇ!</string>
+    <string name="search_hint">ಸ್ಥಳೀಯ ಉತ್ಪನ್ನಗಳನ್ನು ಹುಡುಕಿ…</string>
+    <string name="categories_title">ವಿಭಾಗಗಳು</string>
+    <string name="new_arrivals">ಹೊಸ ಉತ್ಪನ್ನಗಳು</string>
+    <string name="no_products">ಯಾವುದೇ ಉತ್ಪನ್ನಗಳು ಕಂಡುಬಂದಿಲ್ಲ</string>
+
+    <string name="cat_handicrafts">ಹಸ್ತಕಲೆ</string>
+    <string name="cat_toys">ಆಟಿಕೆಗಳು</string>
+    <string name="cat_home_decor">ಮನೆಯ ಅಲಂಕಾರ</string>
+    <string name="cat_organic_food">ಸಾವಯವ ಆಹಾರ</string>
+    <string name="cat_clothes">ಬಟ್ಟೆಗಳು</string>
+    <string name="cat_art">ಕಲೆ</string>
+    <string name="cat_all">ಎಲ್ಲವೂ</string>
+
+    <string name="view_button">ವಿವರಗಳನ್ನು ನೋಡಿ</string>
+    <string name="rating_prefix"> (4.5)</string>
+    <string name="reviews_suffix"> ವಿಮರ್ಶೆಗಳು</string>
+
+    <string name="product_details">ಉತ್ಪನ್ನದ ವಿವರಗಳು</string>
+    <string name="product_not_found">ಉತ್ಪನ್ನ ಕಂಡುಬಂದಿಲ್ಲ</string>
+    <string name="description_label">ವಿವರಣೆ</string>
+    <string name="verified_artisan">ಪರಿಶೀಲಿಸಿದ ಸ್ಥಳೀಯ ಕಲಾವಿದರು</string>
+    <string name="view_shop">ಅಂಗಡಿಯನ್ನು ನೋಡಿ</string>
+    <string name="wishlist">ಮೆಚ್ಚಿನವು</string>
+    <string name="check_stock">ಸ್ಟಾಕ್ ಪರಿಶೀಲಿಸಿ</string>
+    <string name="request_sent">ನಿಮ್ಮ ವಿನಂತಿಯನ್ನು ಕಲಾವಿದರಿಗೆ ಕಳುಹಿಸಲಾಗಿದೆ</string>
+
+    <string name="list_product_title">ನಿಮ್ಮ ಉತ್ಪನ್ನವನ್ನು ಪಟ್ಟಿ ಮಾಡಿ</string>
+    <string name="add_photos">ಉತ್ಪನ್ನದ ಫೋಟೋಗಳನ್ನು ಸೇರಿಸಿ</string>
+    <string name="product_name_label">ಉತ್ಪನ್ನದ ಹೆಸರು</string>
+    <string name="price_label">ಬೆಲೆ (₹)</string>
+    <string name="category_label">ವಿಭಾಗ</string>
+    <string name="seller_name_label">ಮಾರಾಟಗಾರರ ಹೆಸರು</string>
+    <string name="publish_button">ಉತ್ಪನ್ನವನ್ನು ಪ್ರಕಟಿಸಿ</string>
+    <string name="fill_fields_error">ದಯವಿಟ್ಟು ಎಲ್ಲಾ ಕ್ಷೇತ್ರಗಳನ್ನು ಭರ್ತಿ ಮಾಡಿ</string>
+    <string name="product_added_success">ಉತ್ಪನ್ನವನ್ನು ಯಶಸ್ವಿಯಾಗಿ ಸೇರಿಸಲಾಗಿದೆ!</string>
+
+    <string name="nav_home">ಮುಖಪುಟ</string>
+    <string name="nav_explore">ಅನ್ವೇಷಿಸಿ</string>
+    <string name="nav_favorites">ಮೆಚ್ಚಿನವುಗಳು</string>
+    <string name="nav_cart">ಕಾರ್ಟ್</string>
+    <string name="nav_profile">ಪ್ರೊಫೈಲ್</string>
+
+    <string name="switch_language">ಭಾಷೆಯನ್ನು ಬದಲಿಸಿ</string>
+    <string name="lang_en">English</string>
+    <string name="lang_kn">ಕನ್ನಡ</string>
+</resources>
